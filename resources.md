@@ -1,68 +1,151 @@
 ##### [Introduction](introduction) | Resources | [Evaluation](evaluation) | [Expectations](expectations) | [Important](important)
 ***
-[Textbook](#textbook) | [System Requirements](#system-requirements)
+[Textbook](#textbook-and-access-code) | [System Requirements](#system-requirements) | [AI Tools](#artificial-intelligence-tools) | [Technical Support](#technical-support)
 
-## Textbook & Access Code 
+## Textbook and Access Code
 
 ### Inclusive Access
-Inclusive Access (IA) is the digital format of a textbook in place of a physical textbook as your required material. It provides you with instant full digital access to the textbook and courseware on the first day of class. The material is available through a link (SBCC Digital Courseware) in your class Canvas page. 
 
-**Please see the “Welcome to IA” email for the exact opt-out deadline.** You will have until the deadline to "opt out" of Inclusive Access and obtain the material required on your own.
+Inclusive Access (IA) provides digital access to the required textbook and Cengage courseware beginning on the first day of class. You can access these materials through the **SBCC Digital Courseware** link in Canvas.
 
-If you do not opt out by the deadline, you will receive an invoice from the Campus Store in 5 -10 business days after the deadline. You will be able to pay for the material through your student portal (my.sbcc.edu) after the census date. Pricing and book information will be at the bottom of the "Welcome to IA" you will receive through your SBCC email.
+**Please review the "Welcome to IA" email sent to your SBCC email account for the exact opt-out deadline, price, and billing information.** You may opt out of Inclusive Access by the stated deadline and obtain the required course materials independently. If you opt out, you must still obtain access to the required textbook and SAM courseware.
 
-**If you have a book grant or scholarship through the SBCC Campus Store, do not opt out; your grant will pay for your textbook.**
+If you do not opt out by the deadline, the Campus Store will bill you for the course materials. Refer to your "Welcome to IA" email for payment instructions and check your [SBCC student portal](https://my.sbcc.edu/) for billing information.
 
-For questions regarding IA access, please contact Peter Yuen, Textbook Coordinator, at pjyuen@pipeline.sbcc.edu.
+**If you receive a book grant or scholarship through the SBCC Campus Store, verify whether it covers Inclusive Access before opting out.**
 
-#### Inclusive Access-Course Materials Will Be Available Through Canvas 1st Day Of Class
- - Title: **IA - SAM Office 365/2021 Assessments, Training and Projects with access to eBook, 1 term**  
- - Authors: **SAM**
- - ISBN13: **978-0-357-67746-9**
- - **©2023 Cengage**
+For questions about Inclusive Access, contact Peter Yuen, Textbook Coordinator, at [pjyuen@pipeline.sbcc.edu](mailto:pjyuen@pipeline.sbcc.edu), or contact the [SBCC Campus Store](https://www.sbccbooks.com/site_customer_service.asp).
+
+#### Required Course Materials
+
+- **Title:** IA - SAM Office 365/2021 Assessments, Training and Projects with access to eBook, 1 term
+- **Authors:** SAM
+- **ISBN-13:** 978-0-357-67746-9
+- **Publisher:** Cengage, © 2023
 
 ## System Requirements
 
-### CANVAS:
-###### Supported Browsers
-For best performance, Canvas should be used on the current or first previous major release of Chrome, Firefox, Edge, or Safari. Because it's built using web standards, Canvas runs on Windows, Mac, Linux, iOS, Android, or any other device with a modern web browser.
+This course requires access to Canvas, Cengage SAM (Skills Assessment Manager), and the Windows desktop version of Microsoft Excel. You will also use a web-based artificial intelligence (AI) tool for the Copilot Labs.
 
-Canvas only requires an operating system that can run the latest compatible web browsers. Your computer operating system should be kept up to date with the latest recommended security updates and upgrades.
+**Before beginning your coursework, make sure you can access Canvas and SAM, open Microsoft Excel, and download and save Excel workbooks.** If you do not have access to a suitable Windows computer, review the alternatives described below.
 
-### SAM:
-###### Supported Browsers
+### Canvas
 
-*   **Chrome** current and preceding version
-*   **Firefox** current and preceding version
-*   **Edge** current and preceding version (Windows only)
+#### Supported Browsers
 
-It is recommended that you should always use the most current version of your preferred browser. Your browser will notify you if there is a new version available.
+For best performance, use the current or immediately preceding major release of one of the following browsers:
 
-###### Workstation Recommendations
+- Google Chrome
+- Mozilla Firefox
+- Microsoft Edge
+- Apple Safari
 
-*   Download bandwidth: 5+ Mbps
-*   RAM: 2+ GB
-*   CPU: 1.8+ GHz / multi-core
-*   Display: 1366 × 768, color
-*   Graphics: DirectX, 64+ MB
-*   Sound (for some content)
+Canvas can be accessed from Windows, macOS, Linux, and mobile devices with compatible browsers. However, being able to access Canvas does not mean that your device can complete all Excel or SAM assignments.
 
->Note: No chromebooks or personal phones(ios/android)
+Keep your operating system and browser up to date with security updates.
 
-#### Microsoft Excel
+See [Canvas browser and computer requirements](https://community.instructure.com/en/en/kb/articles/662718-what-are-the-browser-and-computer-requirements-for-instructure-products) for additional information.
 
-A fully **installed** Microsoft Excel version is required to complete online projects. Online projects do not work with the web based versions[^1] of Microsoft Excel. Office Online files have a different structure than files created on the desktop version of Office.
+### Cengage SAM
 
-* Windows 10 or later: Microsoft Excel 2021 Home, Premium or University(this can be installed via Office 365) or Microsoft 365. Check your Office version: [About Office: What version of Office am I using?](https://support.microsoft.com/en-us/office/about-office-what-version-of-office-am-i-using-932788b8-a3ce-44bf-bb09-e334518b8b19?ui=en-us&rs=en-us&ad=us)
+#### Supported Browsers
 
-SBCC Students have access to install Microsoft Office products via SBCC Pipeline for free. Please see the Business Computer Lab for help, or you also may schedule a zoom session with me.  
+For Windows, Cengage recommends the current or immediately preceding version of:
 
-> macOS: This course does not officially support MS Excel with an Apple/Mac OS. Some project steps are different on Microsoft Excel for Mac. Instructions may include Mac accommodations for students, but features such as Power Query or Power Pivot are not available on Excel for Mac. SBCC Students who have an Apple computer, may also have access to a SBCC Virtual Desktop that has Microsoft Windows and MS Office 2021 installed or may install Windows 10 as an additional operating system on their computer. 
+- Google Chrome
+- Microsoft Edge
 
-If you do not have the recommended operating system and office version, you should consider either using the Business Communication labs on SBCC main campus, or using our SBCC Virtual Desktop Infrastructure(VDI). Here are the [instructions](https://docs.google.com/document/d/1duD0mKjnK5eJka20VJgY-DK_a2k3gigrPG4U546Ma2I/edit) for using VDI. 
+On macOS, SAM supports current and immediately preceding versions of Chrome and Safari. Firefox may work but is not officially supported by Cengage SAM.
 
-[^1]: OFFICE 365 users: when you click on MS Excel, and a web browser opens up with Excel, you are in the web version. It will not work! Look in the upper right corner for the button to "Install Office" on your desktop/laptop.
+For this course, Google Chrome or Microsoft Edge is recommended when working in Windows.
 
-#### Microsoft Copilot
+See [Cengage SAM system requirements](https://help.cengage.com/sam/student/common/system-requirements.html) for additional information.
 
-Students will need a reliable internet connection and an up-to-date web browser, such as Microsoft Edge, Google Chrome, Firefox, or Safari, to access Microsoft Copilot or ChatGPT. Both applications offer free web-based versions, and no paid AI subscription, additional software installation, or Copilot integration with Microsoft Excel is required. Creating a free account is recommended to retain conversation history and access additional features. These AI tools are available on Windows and macOS. Students are encouraged to use a desktop or laptop computer to work with Excel and their chosen AI application simultaneously.
+#### Workstation Recommendations
+
+| Component | Cengage SAM recommendation | COMP 109 recommendation |
+| --- | --- | --- |
+| Internet download speed | 5 Mbps or higher | Reliable broadband connection |
+| Memory (RAM) | 2 GB or higher | 8 GB or more |
+| Processor | 1.8 GHz or faster, multicore | Modern multicore processor |
+| Display | 1366 × 768 or higher | 1920 × 1080 or higher, if available |
+| Graphics | DirectX, 64 MB or higher | Graphics compatible with your operating system and Excel |
+| Input devices | Standard keyboard | Keyboard and mouse or trackpad |
+| Audio | Sound for some content | Speakers or headphones |
+
+The COMP 109 recommendations are intended to provide a more comfortable experience when using Excel, Canvas, SAM, and AI tools simultaneously. They are not additional Cengage minimum requirements.
+
+> **Important:** Chromebooks, tablets, and smartphones are not sufficient as your only device for this course. Although you may be able to access some course content on these devices, you must have access to a compatible Windows desktop Excel environment to complete all assignments.
+
+### Microsoft Excel
+
+#### Required Software
+
+**Microsoft Excel for Microsoft 365 (Windows desktop application)** is the recommended version for this course. Windows 11 is the recommended operating system.
+
+You must use the installed desktop version of Excel for SAM workbook projects and Capstone Projects. Excel for the web does not provide all the features required by these assignments and is not an acceptable substitute.
+
+Although the textbook references Microsoft 365 and Excel 2021, students are encouraged to use the current Microsoft 365 desktop application. Windows 10 and Office 2021 have reached the end of their standard Microsoft support lifecycles; they are not recommended as new setups for this course. Contact your instructor if you have an older installation and are unsure whether it meets the course requirements.
+
+To identify your installed version, see [About Office: What version of Office am I using?](https://support.microsoft.com/en-us/office/about-office-what-version-of-office-am-i-using-932788b8-a3ce-44bf-bb09-e334518b8b19).
+
+#### Installing Microsoft 365
+
+Currently enrolled SBCC students have access to Microsoft Office applications, including Excel, at no additional cost while eligible for the college's license.
+
+1. Visit the [Microsoft 365 installation portal for SBCC students](https://copilot.cloud.microsoft/apps/?whr=pipeline.sbcc.edu).
+2. Sign in with your SBCC Pipeline email account.
+3. Locate the option to install Microsoft 365 applications and follow the installation instructions.
+4. Open Excel from your Windows Start menu and sign in with your SBCC account if prompted.
+
+> **Important:** Opening Excel in your web browser does not install the desktop application. Make sure you can launch the installed version of Excel before beginning your SAM projects.
+
+For current installation and account information, see [SBCC Student Technology Support](https://sbcc.edu/it/studenttechsupport.php).
+
+#### Mac Users
+
+This course is designed for the Windows version of Microsoft Excel. While Excel for macOS supports many spreadsheet features, its interface and functionality differ from the Windows version. Some advanced features, including Power Pivot, are unavailable on Mac, and Power Query capabilities differ by platform.
+
+Mac users may use Excel for Mac for compatible activities, but they must have access to the Windows desktop version of Excel for assignments requiring Windows-specific features. The instructor cannot guarantee that all Mac-based project steps will match the course instructions.
+
+If you use a Mac, the recommended alternative is the SBCC Virtual Desktop service or an appropriate campus computer lab.
+
+#### SBCC Virtual Desktop Infrastructure (VDI)
+
+SBCC provides eligible students with access to a remote Windows desktop with Microsoft Office installed. This allows students to work in a Windows environment without installing Windows on their own computers.
+
+- [Access SBCC Virtual Desktop](https://vmview.sbcc.edu)
+- [Set up multifactor authentication for VDI](https://sbcc.edu/it/vdi2fasetupinstructions.php)
+- [SBCC Student Technology Support](https://sbcc.edu/it/studenttechsupport.php)
+
+Multifactor authentication (MFA) is required. Set up and test your access early in the semester. Verify that you can open Excel and transfer your assignment files between your device and the virtual desktop.
+
+If you are unable to use VDI or install Microsoft Excel, contact your instructor to discuss available alternatives, including campus computer labs.
+
+### Artificial Intelligence Tools
+
+The Copilot Labs are designed to explore how artificial intelligence can assist you with learning and using Microsoft Excel.
+
+Microsoft Copilot is the recommended tool, but you may use ChatGPT as an alternative:
+
+- [Microsoft Copilot](https://copilot.microsoft.com/)
+- [ChatGPT](https://chatgpt.com/)
+
+You will need a reliable internet connection and an up-to-date web browser, such as Chrome, Edge, Firefox, or Safari. Free web-based versions of both applications are available. No paid AI subscription, additional software installation, or Copilot integration with Excel is required. A free account is recommended for retaining conversation history when available.
+
+You are encouraged to use a desktop or laptop computer so that you can work with Excel and your chosen AI application at the same time. If you use ChatGPT instead of Copilot, identify the AI application used when submitting your lab assignment.
+
+AI-generated responses may be inaccurate or may refer to features unavailable in your version of Excel. Always evaluate and verify recommendations before applying them. Do not enter personal, confidential, or sensitive information into an AI tool. Follow the course's academic integrity and AI-use policies for all assignments.
+
+### Technical Support
+
+If you encounter technical difficulties, use the following resources:
+
+- **Canvas, SBCC accounts, Microsoft 365, and Virtual Desktop:** [SBCC Student Technology Support](https://sbcc.edu/it/studenttechsupport.php)
+- **Textbook and Inclusive Access:** [SBCC Campus Store](https://www.sbccbooks.com/site_customer_service.asp)
+- **SAM access or technical issues:** [Cengage Technical Support](https://support.cengage.com/)
+- **Course instructions and Excel-related questions:** Contact your instructor or arrange a Zoom session.
+
+When reporting a technical issue, identify the assignment, describe the problem and any error message, and indicate the operating system, Excel version, and browser you are using. Include a screenshot when helpful.
+
+Do not wait until an assignment is due to report a technical problem.
