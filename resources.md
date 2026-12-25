@@ -62,3 +62,7 @@ SBCC Students have access to install Microsoft Office products via SBCC Pipeline
 If you do not have the recommended operating system and office version, you should consider either using the Business Communication labs on SBCC main campus, or using our SBCC Virtual Desktop Infrastructure(VDI). Here are the [instructions](https://docs.google.com/document/d/1duD0mKjnK5eJka20VJgY-DK_a2k3gigrPG4U546Ma2I/edit) for using VDI. 
 
 [^1]: OFFICE 365 users: when you click on MS Excel, and a web browser opens up with Excel, you are in the web version. It will not work! Look in the upper right corner for the button to "Install Office" on your desktop/laptop.
+
+#### Microsoft Copilot
+
+Students will need a reliable internet connection and an up-to-date web browser, such as Microsoft Edge, Google Chrome, Firefox, or Safari, to access Microsoft Copilot or ChatGPT. Both applications offer free web-based versions, and no paid AI subscription, additional software installation, or Copilot integration with Microsoft Excel is required. Creating a free account is recommended to retain conversation history and access additional features. These AI tools are available on Windows and macOS. Students are encouraged to use a desktop or laptop computer to work with Excel and their chosen AI application simultaneously.
