@@ -65,4 +65,6 @@ Although COMP 109 is designed for Excel beginners, you probably should feel some
 
 **T01:T02** - Short form for the TEST modules and consists of a SAM capstone project.
 
+**Copilot** - Microsoft Copilot is an AI tool that uses plain-language prompts to answer questions, create content, analyze data, and automate everyday tasks.
+
 Note:
