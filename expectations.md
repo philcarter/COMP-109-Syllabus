@@ -18,9 +18,9 @@ Staying connected is integral to this course. As your instructor, I’ll regular
 
 **Capstone** projects measure students’ mastery of learning objectives across multiple modules. Each Capstone project covers vital skills across the group level of modules. They take approximately 50-75 minutes to complete; the time will vary by student and number of steps. SAM Capstone Projects are used as rigorous assessments for the test modules, each worth 10%. (Plan 2 hours)  
 
-**Training** is an interactive training activity for each module.(Plan 1 hour). Only the first four modules are graded. The remaining training activities are available.
+**Training** is an interactive training activity for each module.(Plan 1 hour). Only the first four modules are graded. The remaining training activities are optional.
 
-**Quick Check** are session review questions taken from the textbook. The activity will require submitting five answers. They take about 20-30 minutes to complete; the time will vary by student. These questions are used to support the textbook material. (Plan 1 hour)
+**Copilot Lab** ais an interactive activity designed to introduce you to the effective and responsible use of artificial intelligence (AI) when learning and working with Excel. You will learn to construct effective prompts, evaluate AI-generated recommendations, troubleshoot problems, and independently verify results using Excel. These activities reinforce module learning objectives while developing critical thinking and problem-solving skills. Although the labs reference Microsoft Copilot, you may use ChatGPT as an alternative. No paid AI subscription is required. Copilot Labs take approximately 25–35 minutes to complete. (Plan 1 hour)
 
 **Progress Review** is a check-in questionnaire. This allows you and your instructor to communicate your progress (Plan 1 hour)
 
